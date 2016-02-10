@@ -17,3 +17,12 @@ var appId:String = "yourAppId";
 FPHockeyApp.manager.configureWithIdentifier(appId);
 FPHockeyApp.manager.startManager();
 ```
+
+# FPCrashManager
+soon
+
+# FPUpdateManager
+soon
+
+# FPFeedbackManager
+soon

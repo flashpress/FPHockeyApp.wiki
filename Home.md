@@ -1,3 +1,6 @@
+# ASDOC
+[http://flashpress.ru/blog/contents/ane/hockeyapp/7.1/asdoc/](http://flashpress.ru/blog/contents/ane/hockeyapp/7.1/asdoc/)
+
 # Information
 ```ActionScript
 trace('new FPHockeyApp');
